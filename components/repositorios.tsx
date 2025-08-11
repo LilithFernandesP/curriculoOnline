@@ -17,7 +17,7 @@ const Repositorios = async () => {
                         <a href='#' className="text-[#31F0AF]  p-25 text-2xl font-bold">CatWise</a>
                     </div>
                 </div>
-                <div className="md:flex gap-1 hidden flex-col w-[50%]">
+                <div className="flex gap-1 flex-col w-[50%]">
                     <div className="w-full relative">
                         <Image
                             alt="catwiseex"
